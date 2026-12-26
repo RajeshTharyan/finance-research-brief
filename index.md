@@ -5,6 +5,8 @@ title: Finance Research Brief
 
 A weekly reading list covering asset pricing, fintech and DeFi, climate risk, machine learning in finance, corporate governance, ESG, corporate finance and inequality.
 
+**Latest edition:** [25 December 2026](2026-12-25.html)
+
 ## Friday editions
 
 - [25 December 2026](2026-12-25.html)
