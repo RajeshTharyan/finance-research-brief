@@ -25,4 +25,4 @@ A weekly reading list covering asset pricing, fintech and DeFi, climate risk, ma
 - [25 September 2026](2026-09-25.html)
 - [18 September 2026](2026-09-18.html)
 
-Archive of 15 consecutive Friday editions from 18 September to 25 December 2026. Recovered editions are concise public digests of the original briefs.
+Archive of 15 consecutive Friday editions from 18 September to 25 December 2026. The 18 September, 18 December and 25 December issues use the full paper-by-paper format. The 12 intervening issues are retrospective backfill digests.
