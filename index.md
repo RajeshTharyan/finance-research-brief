@@ -9,6 +9,18 @@ A weekly reading list covering asset pricing, fintech and DeFi, climate risk, ma
 
 - [25 December 2026](2026-12-25.html)
 - [18 December 2026](2026-12-18.html)
+- [11 December 2026](2026-12-11.html)
+- [4 December 2026](2026-12-04.html)
+- [27 November 2026](2026-11-27.html)
+- [20 November 2026](2026-11-20.html)
+- [13 November 2026](2026-11-13.html)
+- [6 November 2026](2026-11-06.html)
+- [30 October 2026](2026-10-30.html)
+- [23 October 2026](2026-10-23.html)
+- [16 October 2026](2026-10-16.html)
+- [9 October 2026](2026-10-09.html)
+- [2 October 2026](2026-10-02.html)
+- [25 September 2026](2026-09-25.html)
 - [18 September 2026](2026-09-18.html)
 
-This archive lists recovered editions only; gaps do not imply a brief was not issued.
+Archive of 15 consecutive Friday editions from 18 September to 25 December 2026. Recovered editions are concise public digests of the original briefs.
